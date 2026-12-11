@@ -126,6 +126,8 @@ namespace FrontlineMap
 
             void Update()
             {
+                // DynamicMap exists only while a mission is running.
+                if (!MissionManager.IsRunning) return;
                 try
                 {
                     if (Input.GetKeyDown(cfgToggleKey.Value))
